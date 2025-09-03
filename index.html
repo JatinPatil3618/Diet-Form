@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Diet Form</title>
+</head>
+<body>
+  <fieldset>
+
+ <h1 style="text-align: center;">DIET FORM</h1>
+ <link rel="stylesheet" href="style.css">
+
+  <form>
+   <hr>
+    <fieldset>
+    <legend><h3>PERSONAL DETAILS</h3></legend>
+    <label>Enter Your Name : </label>
+    <input type="text" name="name"><br><br>
+
+    <label>Enter Your Age : </label>
+    <input type="number" name="age" min="1"><br><br>
+    
+    <label>Gender : </label>
+    <select name="starter">
+       <option value="Gender">Gender</option>
+       <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">other</option>
+    </select><br><br>
+    
+    <label>Upload Your Photo : </label><br>
+  <label>Select a recent photo (optional)</label><br>
+  <input type="file" name="photo" accept="image/*"><br><br>
+    
+     <label>Enter Your Phone Number : </label>
+    <input type="tel" name="phone"><br><br>
+    
+    <label>Enter Your Email : </label>
+<input type="email" name="email" ><br><br>
+</fieldset><br>
+    <fieldset>
+   
+    
+    <legend><h3>GOAL</h3></legend>
+    <input type="radio" name="type" value="Weight Gain"> Weight Gain<br>
+    <input type="radio" name="type" value="Weight Loss"> Weight Loss<br>
+    <input type="radio" name="type" value="Muscle building"> Muscle Building<br>
+    <input type="radio" name="type" value="Healthy Lifestyle"> Healthy Lifestyle<br>
+    
+    </fieldset><br>
+    
+    
+   <fieldset>
+    <legend><h3>MEAL TYPE</h3></legend>
+    <input type="radio" name="type" value="Veg"> Veg<br>
+    <input type="radio" name="type" value="NonVeg"> Non-Veg<br>
+    <input type="radio" name="type" value="Vegan">Vegan<br>
+    
+   </fieldset><br>
+
+    <fieldset>
+   
+    <legend><h3>SELECT ITEMS </h3></legend>
+    <label>Select Preferred Veg Items:</label><br>
+    <input type="checkbox" name="item" value="Paneer"> Paneer<br>
+    <input type="checkbox" name="item" value="Dal"> Dal<br>
+    <input type="checkbox" name="item" value="Salad"> Salad<br>
+    <input type="checkbox" name="item" value="Juice"> Juice<br> 
+    <input type="checkbox" name="item" value="Curd"> Curd<br>
+    <input type="checkbox" name="item" value="Fruits"> Fruits<br><br>
+    
+    <label>Select Preferred Non-Veg Items:</label><br>
+    <input type="checkbox" name="nonveg_item" value="Chicken"> Chicken<br>
+    <input type="checkbox" name="nonveg_item" value="Eggs"> Eggs<br>
+    <input type="checkbox" name="nonveg_item" value="Fish"> Fish<br>
+    <input type="checkbox" name="nonveg_item" value="Mutton"> Mutton<br>
+    <input type="checkbox" name="nonveg_item" value="Prawns"> Prawns<br>
+    <input type="checkbox" name="nonveg_item" value="Omelette"> Omelette<br><br>
+    
+    <label>Select Preferred Vegan Items:</label><br>
+    <input type="checkbox" name="vegan_item" value="Tofu"> Tofu<br>
+    <input type="checkbox" name="vegan_item" value="Soy Milk"> Soy Milk<br>
+    <input type="checkbox" name="vegan_item" value="Almond Milk"> Almond Milk<br>
+    <input type="checkbox" name="vegan_item" value="Vegetable Salad"> Vegetable Salad<br>
+    <input type="checkbox" name="vegan_item" value="Fruits"> Fruits<br>
+    <input type="checkbox" name="vegan_item" value="Chickpeas"> Chickpeas<br><br>
+    
+    </fieldset><br>
+  
+    <fieldset>
+      <legend><h3>MEAL TIMING</h3></legend>
+    
+   
+   <label for="breakfast_time">Breakfast Time : </label>
+  <input type="time" id="breakfast_time" name="breakfast_time"><br><br>
+
+  <label for="lunch_time">Lunch Time : </label>
+  <input type="time" id="lunch_time" name="lunch_time"><br><br>
+
+  <label for="dinner_time">Dinner Time : </label>
+  <input type="time" id="dinner_time" name="dinner_time"><br><br>
+    
+     </fieldset><br>
+     
+    
+       <fieldset>
+  <legend><h3>WEEKLY MEAL SELECTION</h3></legend>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+      <th>Day</th>
+      <th>Breakfast</th>
+      <th>Lunch</th>
+      <th>Dinner</th>
+    </tr>
+
+   
+     <tr>
+      <td>Monday</td>
+      <td>
+        <select name="monday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Oats">Oats with Fruits (Vegan)</option>
+          <option value="Upma">Vegetable Upma (Veg)</option>
+          <option value="Boiled Eggs">Boiled Eggs (Non-Veg)</option>
+          <option value="Smoothie">Vegan Smoothie</option>
+        </select>
+      </td>
+      <td>
+        <select name="monday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Grilled Chicken">Grilled Chicken + Rice (Non-Veg)</option>
+          <option value="Rajma">Rajma + Brown Rice (Veg)</option>
+          <option value="Quinoa Salad">Quinoa Salad (Vegan)</option>
+          <option value="Paneer Curry">Paneer Curry (Veg)</option>
+        </select>
+      </td>
+      <td>
+        <select name="monday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Fish Veggies">Grilled Fish + Veggies (Non-Veg)</option>
+          <option value="Khichdi">Moong Dal Khichdi (Veg)</option>
+          <option value="Tofu Stir Fry">Tofu Stir Fry (Vegan)</option>
+          <option value="Veg Soup">Vegetable Soup (Vegan)</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Tuesday</td>
+      <td>
+        <select name="tuesday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Poha">Poha (Veg)</option>
+          <option value="Omelette">Omelette (Non-Veg)</option>
+          <option value="Soy Milk Cereal">Soy Milk + Cereal (Vegan)</option>
+          <option value="Fruit Bowl">Fresh Fruit Bowl (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="tuesday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Chicken Salad">Chicken Salad (Non-Veg)</option>
+          <option value="Dal Roti">Dal + Roti (Veg)</option>
+          <option value="Chickpea Bowl">Chickpea Bowl (Vegan)</option>
+          <option value="Veg Biryani">Veg Biryani + Curd</option>
+        </select>
+      </td>
+      <td>
+        <select name="tuesday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Egg Curry">Egg Curry + Rice (Non-Veg)</option>
+          <option value="Tofu Curry">Tofu Curry (Vegan)</option>
+          <option value="Vegetable Soup">Vegetable Soup (Vegan)</option>
+          <option value="Mixed Daal">Mixed Daal + Chapati (Veg)</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Wednesday</td>
+      <td>
+        <select name="wednesday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Sprouts">Sprouts (Vegan)</option>
+          <option value="Stuffed Paratha">Stuffed Paratha (Veg)</option>
+          <option value="Egg Sandwich">Egg Sandwich (Non-Veg)</option>
+          <option value="Tofu Wrap">Tofu Wrap (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="wednesday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Fish Curry">Fish Curry + Rice (Non-Veg)</option>
+          <option value="Palak Paneer">Palak Paneer (Veg)</option>
+          <option value="Vegan Curry">Vegan Chickpea Curry</option>
+          <option value="Curd Rice">Curd Rice (Veg)</option>
+        </select>
+      </td>
+      <td>
+        <select name="wednesday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Grilled Chicken">Grilled Chicken (Non-Veg)</option>
+          <option value="Vegetable Pulao">Vegetable Pulao (Veg)</option>
+          <option value="Tofu Salad">Tofu Salad (Vegan)</option>
+          <option value="Lentil Soup">Lentil Soup (Vegan)</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Thursday</td>
+      <td>
+        <select name="thursday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Ragi Dosa">Ragi Dosa (Veg)</option>
+          <option value="Egg Bhurji">Egg Bhurji (Non-Veg)</option>
+          <option value="Avocado Toast">Avocado Toast (Vegan)</option>
+          <option value="Chia Pudding">Chia Pudding (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="thursday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Chicken Biryani">Chicken Biryani (Non-Veg)</option>
+          <option value="Kadhi Chawal">Kadhi Chawal (Veg)</option>
+          <option value="Lentil Bowl">Lentil Bowl (Vegan)</option>
+          <option value="Vegetable Curry">Vegetable Curry (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="thursday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Grilled Salmon">Grilled Salmon (Non-Veg)</option>
+          <option value="Stuffed Capsicum">Stuffed Capsicum (Veg)</option>
+          <option value="Tofu Wrap">Tofu Wrap (Vegan)</option>
+          <option value="Pumpkin Soup">Pumpkin Soup (Vegan)</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Friday</td>
+      <td>
+        <select name="friday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Vegetable Poha">Vegetable Poha (Veg)</option>
+          <option value="Boiled Eggs">Boiled Eggs (Non-Veg)</option>
+          <option value="Fruit Smoothie">Fruit Smoothie (Vegan)</option>
+          <option value="Oats Bowl">Oats Bowl (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="friday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Chicken Soup">Chicken Soup + Bread (Non-Veg)</option>
+          <option value="Paneer Rice">Paneer + Rice (Veg)</option>
+          <option value="Veg Curry">Mixed Veg Curry (Vegan)</option>
+          <option value="Curd Rice">Curd Rice (Veg)</option>
+        </select>
+      </td>
+      <td>
+        <select name="friday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Fish Curry">Fish Curry (Non-Veg)</option>
+          <option value="Dal Tadka">Dal Tadka + Rice (Veg)</option>
+          <option value="Tofu Rice">Tofu + Brown Rice (Vegan)</option>
+          <option value="Veg Stew">Veg Stew (Vegan)</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Saturday</td>
+      <td>
+        <select name="saturday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Idli">Idli + Coconut Chutney (Veg)</option>
+          <option value="Egg Roll">Egg Roll (Non-Veg)</option>
+          <option value="Vegan Pancake">Vegan Pancake</option>
+          <option value="Muesli">Muesli + Almond Milk (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="saturday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Chicken Wrap">Chicken Wrap (Non-Veg)</option>
+          <option value="Chole Rice">Chole + Rice (Veg)</option>
+          <option value="Soy Curry">Soybean Curry (Vegan)</option>
+          <option value="Mixed Veg Curry">Mixed Veg Curry (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="saturday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Grilled Chicken">Grilled Chicken (Non-Veg)</option>
+          <option value="Paneer Bhurji">Paneer Bhurji + Roti (Veg)</option>
+          <option value="Vegan Curry">Vegan Lentil Curry</option>
+          <option value="Vegetable Soup">Vegetable Soup (Vegan)</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Sunday</td>
+      <td>
+        <select name="sunday_breakfast">
+          <option value="">-- Select --</option>
+          <option value="Paratha Curd">Paratha + Curd (Veg)</option>
+          <option value="Egg Toast">Egg Toast (Non-Veg)</option>
+          <option value="Banana Oats">Banana + Oats (Vegan)</option>
+          <option value="Fruit Salad">Fruit Salad (Vegan)</option>
+        </select>
+      </td>
+      <td>
+        <select name="sunday_lunch">
+          <option value="">-- Select --</option>
+          <option value="Chicken Curry">Chicken Curry + Rice (Non-Veg)</option>
+          <option value="Mix Veg">Mixed Veg + Rice (Veg)</option>
+          <option value="Tofu Salad">Tofu Salad (Vegan)</option>
+          <option value="Vegan Thali">Vegan Thali</option>
+        </select>
+      </td>
+      <td>
+        <select name="sunday_dinner">
+          <option value="">-- Select --</option>
+          <option value="Fish Soup">Fish Soup + Veggies (Non-Veg)</option>
+          <option value="Dhokla">Dhokla + Green Chutney (Veg)</option>
+          <option value="Tofu Curry">Tofu Curry + Rice (Vegan)</option>
+          <option value="Veg Soup">Veg Clear Soup</option>
+        </select>
+      </td>
+    </tr>
+
+    
+  </table>
+</fieldset>
+
+    
+    
+  <fieldset>
+  <legend><h3>Health Issues (If Any)</h3></legend>
+  <label for="health_issues">If any issue related to health, please mention below:</label><br>
+  <textarea id="health_issues" name="health_issues" rows="5" cols="60" placeholder="E.g. diabetes, thyroid, acidity, food allergies..."></textarea><br><br>
+  
+  <label for="additional_notes">Additional Notes or Requirements:</label><br>
+  <textarea id="additional_notes" name="additional_notes" rows="4" cols="60" placeholder="Mention any additional preferences or instructions here..."></textarea>
+
+</fieldset><br><br>
+ <label>
+    <input type="checkbox" name="declaration" required>
+    I accept that all the above information provided by me is true and correct to the best of my knowledge.
+  </label>
+
+
+    <hr>
+
+   <legend style="text-align: center">Click on <strong>Submit</strong> to complete the submission or <strong>Reset</strong> to fill the form again. </legend> <br>
+  <div style="text-align: center;">
+    <input type="submit" value="Submit" 
+           style="font-size: 18px; padding: 10px 30px; background-color: green; color: white; border: none; border-radius: 8px; cursor: pointer; margin-right: 20px;">
+    
+    <input type="reset" value="Reset" 
+           style="font-size: 18px; padding: 10px 30px; background-color: red; color: white; border: none; border-radius: 8px; cursor: pointer;">
+  </div>
+  
+  <p style="color: red; font-size: 16px;">Developer : Jatin Vikas Patil
+  
+    <img src=""C:\Users\jatin\OneDrive\Pictures\Screenshots\Screenshot 2025-02-21 002847.png""
+    
+  </form>
+  </fieldset>
+</body>
+</html>

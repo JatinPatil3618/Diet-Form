@@ -1,0 +1,128 @@
+/* style.css */
+body {
+  background: linear-gradient(135deg, #72edf2 10%, #5151e5 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  margin: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+fieldset {
+  background-color: #ffffffcc;
+  border: 3px solid #4a90e2;
+  border-radius: 12px;
+  padding: 25px 30px;
+  max-width: 600px;
+  box-shadow: 0 8px 20px rgba(74, 144, 226, 0.3);
+  width: 100%;
+}
+
+h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+legend h3 {
+  color: #2980b9;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  color: #34495e;
+  font-weight: 600;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 2px solid #2980b9;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+  outline: none;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #1abc9c;
+  box-shadow: 0 0 8px #1abc9c;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #2980b9;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.center-buttons {
+  text-align: center;
+  margin-top: 15px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 12px 36px;
+  font-size: 17px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin: 0 12px 20px 0;
+  transition: background-color 0.3s ease;
+  font-weight: 700;
+  box-shadow: 0 5px 12px rgba(41, 128, 185, 0.4);
+}
+
+input[type="submit"] {
+  background-color: #2980b9;
+  color: white;
+}
+
+input[type="submit"]:hover {
+  background-color: #1f6391;
+  box-shadow: 0 8px 20px rgba(31, 99, 145, 0.7);
+}
+
+input[type="reset"] {
+  background-color: #e74c3c;
+  color: white;
+}
+
+input[type="reset"]:hover {
+  background-color: #b63125;
+  box-shadow: 0 8px 20px rgba(182, 49, 37, 0.7);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.footer {
+  text-align: center;
+  font-weight: 700;
+  color: #34495e;
+  margin-top: 15px;
+  font-size: 18px;
+  font-style: italic;
+  user-select: none;
+}
